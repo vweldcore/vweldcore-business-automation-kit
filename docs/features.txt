@@ -1,0 +1,33 @@
+VWELDCORE Business Automation Kit
+
+Included Utilities:
+
+1. Client Follow-Up Generator
+- generate client follow-up messages
+- reusable communication workflow
+- lightweight automation utility
+
+2. Payment Reminder Generator
+- generate payment reminder messages
+- operational reminder workflow
+- reusable client communication system
+
+3. Quotation Generator
+- generate simple quotations
+- lightweight business workflow
+- operational quotation template
+
+Core Features:
+- Android-native deployment
+- lightweight Termux infrastructure
+- low RAM usage
+- deployable shell workflows
+- reusable business utilities
+- mobile-first scripting toolkit
+
+Use Cases:
+- freelancers
+- small businesses
+- mobile operators
+- Android automation users
+- lightweight business operations
